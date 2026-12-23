@@ -2,16 +2,16 @@
 
 953261 × 953202 Joint Project · Semester 2/2569
 
-- **Team:** section-group (e.g., 701-G03)
+- **Team:** T__ (team number from your lecturer, e.g., T03)
 - **Sprint board:** paste your GitHub Project link here
 
 ## Team
 
-| Student ID | Name | GitHub | Module (owner) |
-|---|---|---|---|
-| | | | Module A: |
-| | | | Module B: |
-| | | | Module C: |
+| Student ID | Name | 953202 Section (701 / 702) | GitHub | Module (owner) |
+|---|---|---|---|---|
+| | | | | Module A: |
+| | | | | Module B: |
+| | | | | Module C: |
 
 ## Run the app
 
