@@ -1,17 +1,17 @@
 // src/app.js — SHARED FILE: claim it in team chat before editing.
-const path = require('path');
-const express = require('express');
-const routes = require('./routes');
+import path from 'node:path';
+import express from 'express';
+import routes from './routes/index.js';
 
 const app = express();
 const PORT = process.env.PORT || 3000; // Render sets PORT for you (Milestone 3)
 
 // View engine: EJS templates live in /views
 app.set('view engine', 'ejs');
-app.set('views', path.join(__dirname, '..', 'views'));
+app.set('views', path.join(import.meta.dirname, '..', 'views')); // import.meta.dirname = this folder (src)
 
 // Static files (CSS, images, client JS) live in /public
-app.use(express.static(path.join(__dirname, '..', 'public')));
+app.use(express.static(path.join(import.meta.dirname, '..', 'public')));
 
 // Read form data (POST) — you will use this from 28 Jan (CRUD + forms)
 app.use(express.urlencoded({ extended: true }));

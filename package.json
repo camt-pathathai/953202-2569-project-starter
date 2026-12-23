@@ -2,6 +2,7 @@
   "name": "953202-2569-project-starter",
   "version": "1.0.0",
   "description": "953261 x 953202 joint project starter (Express 5 + EJS + Tailwind)",
+  "type": "module",
   "main": "src/app.js",
   "scripts": {
     "start": "node src/app.js",
