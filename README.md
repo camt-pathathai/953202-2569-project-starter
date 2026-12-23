@@ -7,11 +7,11 @@
 
 ## Team
 
-| Member | GitHub | Module (owner) |
-|---|---|---|
-| | | Module A: |
-| | | Module B: |
-| | | Module C: |
+| Student ID | Name | GitHub | Module (owner) |
+|---|---|---|---|
+| | | | Module A: |
+| | | | Module B: |
+| | | | Module C: |
 
 ## Run the app
 
@@ -40,7 +40,7 @@ The `examples` module shows the pattern. Copy it for your own module, then delet
 1. **Pull before coding:** `git pull`
 2. **Edit only your own module's files.** Claim shared files in team chat before editing.
 3. **Commit small, push often,** with clear messages, e.g., `Events: create form`.
-4. **Finished a story?** Add `Closes #` and the issue number to the commit message, e.g., `Events: list page Closes #3`. Its card moves to Done.
+4. **Finished a story and a teammate has tested it?** Add `Closes #` and the issue number to the commit message, e.g., `Events: list page Closes #3`. Its card moves to Done. For work in progress, write `#3` without `Closes`. This links the commit to the card without closing it.
 5. **Before pushing:** `git pull` → run the app → check it works → `git push`. Never push code that breaks `main`.
 6. **Conflict in someone else's file?** Stop and ask its owner.
 
