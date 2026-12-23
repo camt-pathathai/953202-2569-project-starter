@@ -1,0 +1,25 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+
+<h1 class="text-2xl font-bold mb-4">Examples</h1>
+
+<% if (examples.length === 0) { %>
+  <p>No items yet.</p>
+<% } else { %>
+  <table class="w-full bg-white rounded-lg shadow">
+    <thead class="text-left bg-gray-100">
+      <tr><th class="p-3">Title</th><th class="p-3">Date</th><th class="p-3">Category</th></tr>
+    </thead>
+    <tbody>
+      <% examples.forEach((item) => { %>
+        <tr class="border-t">
+          <td class="p-3"><a href="/examples/<%= item.id %>" class="text-blue-600 hover:underline"><%= item.title %></a></td>
+          <td class="p-3"><%= item.date %></td>
+          <td class="p-3"><%= item.category %></td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+<% } %>
+
+<%- include('../partials/footer') %>

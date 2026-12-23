@@ -1,0 +1,12 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+
+<a href="/examples" class="text-blue-600 hover:underline">&larr; Back to list</a>
+<h1 class="text-2xl font-bold my-4"><%= example.title %></h1>
+<dl class="bg-white rounded-lg shadow p-4 grid grid-cols-[8rem_1fr] gap-2">
+  <dt class="font-semibold">Date</dt><dd><%= example.date %></dd>
+  <dt class="font-semibold">Capacity</dt><dd><%= example.capacity %></dd>
+  <dt class="font-semibold">Category</dt><dd><%= example.category %></dd>
+</dl>
+
+<%- include('../partials/footer') %>
